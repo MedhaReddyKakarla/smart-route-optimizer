@@ -56,6 +56,19 @@ python -m uvicorn main:app --reload
 
 Place mode may require several GB of memory on a full-city graph. The default remains a smaller Kukatpally graph.
 
+## Actual geographical coverage
+
+The included road network is configured for Kukatpally and contains 8,933 nodes and 23,172 edges. Its verified bounds are:
+
+- South: 17.4678242
+- North: 17.5217673
+- West: 78.3713146
+- East: 78.4278876
+
+The supported area is also displayed as a rectangle on the map. Locations outside these bounds are rejected with an HTTP 400 error. A tested Charminar coordinate was outside the current dataset and was rejected rather than snapping to a distant road.
+
+Full Hyderabad coverage is optional and can be enabled with `ROAD_NETWORK_MODE=place`, but it was not downloaded during verification because it can require substantially more memory and disk space.
+
 ## API
 
 - `GET /health`
@@ -108,8 +121,8 @@ The real-network benchmark used 7 repeated runs and a NetworkX `length`-weighted
 
 ## Screenshots
 
-![Dashboard route](docs/screenshots/dashboard-route.png)
-![Algorithm comparison](docs/screenshots/dashboard-comparison.png)
+![Dashboard route](docs/screenshots/dashboard-route-final.png)
+![Algorithm comparison](docs/screenshots/dashboard-comparison-final.png)
 
 ## Data and licensing
 
