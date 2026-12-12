@@ -13,6 +13,7 @@ cache/
 .vscode/
 *.graphml
 *.html
+!frontend/index.html
 coverage/
 .coverage
 *.log
