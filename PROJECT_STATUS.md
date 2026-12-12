@@ -29,7 +29,7 @@
 - Live API: Kukatpally-Moosapet browser route returned 3.967 km
 - Browser: source search, destination search, route visualization, comparison, alternatives and closure controls verified
 - Browser: closing a route segment recalculated the swapped route from 3.967 km to 3.996 km
-- Geography: current included graph bounds verified as 17.4678242–17.5217673 latitude and 78.3713146–78.4278876 longitude
+- Geography: default generated graph bounds in the verification dataset were 17.4678242–17.5217673 latitude and 78.3713146–78.4278876 longitude
 - Live comparison: Dijkstra and A* returned 3.967 km for the same objective
 - Simulated traffic: low 3.26 min, medium 4.41 min, heavy 5.87 min on a sample route
 - Road closure: route changed from 3.156 km to 3.200 km after blocking the first route segment
@@ -44,4 +44,4 @@
 
 ## Approval required
 
-No GitHub public repository or push has been created. Deployment is not configured for public hosting.
+The project is hosted in the public GitHub repository. Deployment is not configured for public hosting.

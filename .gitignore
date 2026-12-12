@@ -7,13 +7,24 @@ node_modules/
 .env.*
 !.env.example
 !frontend/.env.example
+# Local credentials and key material
+credentials*.json
+secrets*.json
+*.pem
+*.key
+*.p12
+*.pfx
 .pytest_cache/
 dist/
 cache/
 .vscode/
+.idea/
 *.graphml
 *.html
 !frontend/index.html
 coverage/
 .coverage
 *.log
+.DS_Store
+Thumbs.db
+*.swp
