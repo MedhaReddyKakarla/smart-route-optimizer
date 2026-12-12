@@ -1,0 +1,6 @@
+graph,nodes,edges,dijkstra_median_ms,astar_median_ms,distance,correct,dijkstra_visited,astar_visited
+100 nodes,100,360,0.0879,0.0996,18.0,True,99,99
+approx. 500 nodes,484,1848,0.4478,0.5081,42.0,True,483,483
+approx. 1000 nodes,1024,3968,0.9551,1.0934,62.0,True,1023,1023
+approx. 5000 nodes,5041,19880,5.5025,6.2426,140.0,True,5040,5040
+Kukatpally road network,8933,23172,8.6068,7.6828,3186.0793659448127,True,4330,4330
